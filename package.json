@@ -1,0 +1,7 @@
+{
+  "name": "ecommerce",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix backend run dev"
+  }
+}

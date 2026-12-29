@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shopind ecommerce storefront">
+    <title>Shopind | Everyday essentials</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header class="header">
+        <a class="brand" href="/" aria-label="Shopind home">shop<span>ind</span></a>
+        <nav class="nav">
+            <a href="#products">Shop</a>
+            <a href="#benefits">Why Shopind</a>
+        </nav>
+        <div class="header-actions">
+            <button id="accountButton" class="icon-button" type="button">Sign in</button>
+            <button id="cartButton" class="cart-button" type="button">
+                Cart <span id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">CURATED FOR EVERYDAY LIFE</p>
+                <h1>Good finds,<br>better living.</h1>
+                <p>Thoughtful essentials, simple shopping, and dependable delivery - all in one place.</p>
+                <a class="primary-button" href="#products">Explore products</a>
+            </div>
+            <div class="hero-card" aria-hidden="true">
+                <span class="hero-kicker">THE DAILY EDIT</span>
+                <strong>Up to 30% off</strong>
+                <small>Selected essentials</small>
+            </div>
+        </section>
+
+        <section id="benefits" class="benefits">
+            <article><strong>Fast delivery</strong><span>Reliable shipping updates</span></article>
+            <article><strong>Secure checkout</strong><span>Your details stay protected</span></article>
+            <article><strong>Easy support</strong><span>We are here to help</span></article>
+        </section>
+
+        <section id="products" class="catalog">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">DISCOVER SOMETHING GOOD</p>
+                    <h2>Popular right now</h2>
+                </div>
+                <label class="search">
+                    <span class="sr-only">Search products</span>
+                    <input id="searchInput" type="search" placeholder="Search products">
+                </label>
+            </div>
+            <div id="productGrid" class="product-grid"></div>
+            <div id="productEmpty" class="empty-state" hidden>No products match your search.</div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand" href="/">shop<span>ind</span></a>
+        <p>Simple shopping for everyday essentials.</p>
+        <small>&copy; <span id="year"></span> Shopind</small>
+    </footer>
+
+    <div id="modalBackdrop" class="modal-backdrop" hidden>
+        <section id="modal" class="modal" role="dialog" aria-modal="true"></section>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
